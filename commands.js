@@ -10,6 +10,7 @@
   const history = document.getElementById('command-history');
   const help = document.getElementById('help-output');
   form.hidden = false;
+  input.focus({preventScroll:true});
   form.addEventListener('submit', event => {
     event.preventDefault();
     const entered = input.value.trim();

@@ -11,16 +11,16 @@
 </head>
 <body>
   <main class="page">
-    <h1>Phat Pham</h1>
+    <h1 class="visually-hidden">Phat Pham's terminal</h1>
     <section class="terminal" aria-labelledby="terminal-title">
-      <div class="terminal-bar" aria-hidden="true"><div class="window-controls"><span></span><span></span><span></span></div><span class="window-title">Phat Pham — zsh</span></div>
+      <div class="terminal-bar" aria-hidden="true"><div class="window-controls"><span></span><span></span><span></span></div><span class="window-title">phat@mac: ~ — zsh</span></div>
       <div class="terminal-content">
         <h2 id="terminal-title">Welcome!</h2>
         <p>Type <code>--help</code> to see available commands.</p>
         <div id="command-history" role="log" aria-label="Command history" aria-live="polite"></div>
         <form id="command-form" hidden>
           <label class="visually-hidden" for="command">Command</label>
-          <div class="command-row"><span aria-hidden="true">➜ ~</span><input id="command" name="command" type="text" autocomplete="off" spellcheck="false" enterkeyhint="go"><button class="visually-hidden focusable" type="submit">Run command</button></div>
+          <div class="command-row"><span aria-hidden="true">➜ ~</span><input id="command" name="command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="visually-hidden focusable" type="submit">Run command</button></div>
         </form>
         <template id="help-output">
           <div><p>Available commands:</p><ul>
@@ -42,6 +42,5 @@
       </div>
     </section>
   </main>
-  <footer><p>© Phat Pham</p></footer>
 </body>
 </html>
